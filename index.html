@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أطلس أصوات الحيوانات</title>
+<meta name="claude:search" content="A bright animal atlas for children in Arabic and English, in teal and yellow. Pick an age (3 to 6, 7 to 10, 11 to 15) to see more animals and detail, then press a photo to hear its name in both languages and its real sound. Has a guess-the-animal listening game, search and short facts. Also called a kids animal soundboard or animal encyclopedia.">
+<meta name="description" content="صور وأصوات حقيقية وأسماء منطوقة للحيوانات، للأطفال من 3 إلى 15 سنة. Real animal photos, sounds and spoken names for children aged 3 to 15.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3CD8CC">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://masoudstudio.github.io/animals/">
+<meta property="og:title" content="أطلس أصوات الحيوانات للأطفال">
+<meta property="og:description" content="200 حيوان بالصورة والاسم المنطوق بالعربي والإنجليزي، ومعظمها بصوته الحقيقي. من 3 إلى 15 سنة.">
+<meta property="og:image" content="https://masoudstudio.github.io/animals/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;900&family=Poppins:wght@500;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" id="brand"><b dir="ltr">MASOUD.STUDIO</b><span id="bt"></span></a>
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="q" type="search" autocomplete="off"></label>
+  <a class="lang" id="lang"></a>
+</header>
+
+<section class="hero" id="hero">
+  <div class="heroText">
+    <h1 id="h1"></h1>
+    <p id="lead"></p>
+    <div class="acts"><button class="big" id="heroPlay"><span class="ico"></span><span id="heroLabel"></span></button><button class="big game" data-game><span id="gBtn"></span></button></div>
+  </div>
+  <div class="scene">
+    <div class="poster"><img id="heroImg" alt=""></div>
+  </div>
+</section>
+<section class="floor"><h2 id="ageQ"></h2><div class="ages" id="ages"></div></section>
+
+<nav class="cats" id="cats"></nav>
+<main id="main"></main>
+
+<footer>
+  <div class="fbar"><b dir="ltr">MASOUD.STUDIO</b><button class="big game" data-game><span id="gBtn2"></span></button></div>
+  <details><summary id="fh"></summary>
+    <p id="ft"></p>
+    <div class="scroll"><table><thead id="ch"></thead><tbody id="cb"></tbody></table></div>
+  </details>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dName">
+  <button class="x" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <img id="dImg" alt="">
+  <div class="dBody">
+    <h2 id="dName"></h2><p class="other" id="dOther"></p>
+    <p class="fact" id="dFact"></p>
+    <button class="big" id="dPlay"><span class="ico"></span><span id="dLabel"></span></button>
+    <div class="parts" id="dParts"></div>
+    <p class="quiet" id="dQuiet"></p>
+    <p class="credit" id="dCredit"></p>
+    <div class="steps"><button id="dPrev"></button><button id="dNext"></button></div>
+  </div>
+</dialog>
+
+<dialog id="game" aria-labelledby="gAsk">
+  <button class="x" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="stars" id="gStars" role="img"></div>
+  <div class="ask"><div class="say"><p id="gAsk"></p><p id="gFact"></p><button class="big" id="gHear"><span class="ico"></span><span id="gHearL"></span></button></div></div>
+  <div class="opts" id="gOpts"></div>
+  <div class="end" id="gEnd" hidden><p id="gScore"></p><button class="big" id="gAgain"></button></div>
+  <p class="sr" id="gLive" aria-live="polite"></p>
+</dialog>
+
+<audio id="au" preload="none"></audio>
+<script src="data.js"></script>
+<script src="names.js" id="voice" async></script>
+<script src="app.js"></script>
+</body>
+</html>
